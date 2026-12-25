@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "name": "Hacker Theme",
+  "description": "Matrix green on pure black for Valenced",
+  "plugins": {
+    "involvex.hacker-theme": {
+      "name": "Hacker",
+      "description": "Terminal-inspired Matrix green on pure black, with AMOLED surfaces and a light-mode fallback.",
+      "author": "involvex",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://involvex.github.io/valanced-hacker-theme/pool/involvex.hacker-theme@1.0.0.zip",
+          "sha256": "57105c4f012b4f8e0dfe9d93948435973e5f4c77ef9b21995cdf0f81897b9158",
+          "size": 4632,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "valenced.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
