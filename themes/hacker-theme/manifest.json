@@ -1,9 +1,9 @@
 {
 	"format": 1,
-	"id": "com.example.fonts",
-	"name": "Example Fonts",
-	"description": "Example font packs for Valenced.",
-	"author": "Your Name",
+	"id": "involvex.hacker-theme",
+	"name": "Hacker",
+	"description": "Terminal-inspired Matrix green on pure black, with AMOLED surfaces and a light-mode fallback.",
+	"author": "involvex",
 	"version": "1.0.0",
 	"dependencies": {
 		"valenced.api": {
